@@ -39,9 +39,10 @@ Exit codes: 0 passed, 1 findings, 2 cannot run. "Cannot run" is never a pass.
 
 - New paper: run `doctor` first (before `init`, run it from any folder). If something needed is
   missing, say what and how to get it, and stop. Then follow the interview, then `init`.
-  Use a dedicated new paper folder. The `build/` and `final/` output folders belong to
+  Use a dedicated new paper folder. The `build/`, `final/` and `citations/` folders belong to
   paper-trail, which replaces or removes what is in them. Tell the author to keep personal
-  copies out of both. `init` refuses a folder that already holds `paper.json`, `build` or `final`.
+  copies out of all three. `init` refuses a folder that already holds `paper.json`, `build`,
+  `final` or `citations`.
 - Existing folder with `paper.json`: run `status`, read `argument.md` and whatever files the
   current stage uses, tell the author in a few lines where the paper stands, and continue from
   there. The folder is the record; do not rely on memory of an earlier session. An approval

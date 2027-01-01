@@ -320,11 +320,11 @@ def init(args, root):
         raise PaperError("The title is empty.")
     if os.path.lexists(root / "paper.json"):
         raise PaperError(f"{root} already holds a paper.json. Nothing was changed.")
-    for name in ("build", "final"):
+    for name in ("build", "final", "citations"):
         if os.path.lexists(root / name):
-            raise PaperError(f"{root} already holds {name}. The build/ and final/ output folders belong to "
+            raise PaperError(f"{root} already holds {name}. The build/, final/ and citations/ folders belong to "
                              "paper-trail. Use a dedicated new paper folder and keep personal copies out of "
-                             "build/ and final/. Nothing was changed.")
+                             "build/, final/ and citations/. Nothing was changed.")
     root.mkdir(parents=True, exist_ok=True)
     data = {"schema": 1, "title": args.title.strip(), "style": args.style,
             "stage": "question", "approvals": {}, "checks": {}, **({"sample": True} if args.sample else {})}
