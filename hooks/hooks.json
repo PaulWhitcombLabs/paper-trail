@@ -1,0 +1,16 @@
+{
+  "description": "Keeps edits out of a paper's final/ folder and paper.json.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard_final.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

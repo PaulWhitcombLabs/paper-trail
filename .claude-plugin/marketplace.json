@@ -1,0 +1,14 @@
+{
+  "name": "paper-trail",
+  "description": "The paper-trail plugin: research papers run by a team of agents, with citation checks.",
+  "owner": {
+    "name": "paper-trail contributors"
+  },
+  "plugins": [
+    {
+      "name": "paper-trail",
+      "source": "./",
+      "description": "Run a research paper with a team of agents, drafted from your own argument, with citation checks. Early version."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "paper-trail",
+  "version": "0.1.0",
+  "description": "Run a research paper with a team of agents, drafted from your own argument, with citation checks. Early version.",
+  "author": {
+    "name": "paper-trail contributors"
+  },
+  "license": "MIT",
+  "keywords": ["research", "writing", "citations", "history", "humanities", "academic"]
+}

@@ -1,0 +1,14 @@
+{
+  "commit": "7aa5a6f1a1fa00240f1e9f18f8aaaaf4d8222129",
+  "files": {
+    "run.py": "e28b8df18f5150a9b154cb41d6ddfb25e110601c2f88969d9bdf323d31b094a3",
+    "scripts/concordance/__init__.py": "db75512aee0b9eea97bb88603671e51d7880156366b530e374ac5aeb9d0b0765",
+    "scripts/concordance/ledger.py": "632363a41679d29d59f49548a981cda80bf52ff7cf6deed002ef92707f982588",
+    "scripts/concordance/paper.py": "892917a933cfa5b90d2c13f0e96e05d97e99b45b2dc93900b12926c0a7d8e402",
+    "scripts/concordance/paper_held.py": "ffef990f70d2cc3a5236424a9ef11edfe3da0b73a6080ce10160ad3c09e185ca",
+    "scripts/concordance/paper_inventory.py": "41c0385692dafa30e7cc6caa581240aaeeaa2bb6d20d53e03a77cc91a707d265",
+    "scripts/concordance/references.py": "fe11939da68d3837cf58dc6e7017b245e7969c39f18fd1130c474f1e2364966b",
+    "scripts/concordance/reviewed.py": "a13b4434f2438618992e575eca50cbc4e2d414bf41acf677badde84d9c597973",
+    "scripts/concordance/source_text.py": "ef121ef42656d0c08cf88c332e6c0f54f0d378f4cef9746dc064db8aa7827a97"
+  }
+}
