@@ -32,8 +32,8 @@ paths of any files the author supplied.
    its own year and pages; never pass it off as the original.
 5. Write a record file in your temporary folder (`key` is a bibliography identifier):
 
-       {"key":"smith-2004-dock","type":"book","title":"...",
-        "authors":[{"family":"Smith","given":"A."}],"year":2004,"container":null,"editors":[],
+       {"key":"ng-2004-map","type":"book","title":"Map",
+        "authors":[{"family":"Ng","given":"A."}],"year":2004,"container":null,"editors":[],
         "publisher":null,"place":null,"volume":null,"issue":null,"pages":null,"doi":null,
         "url":null,"isbn":null,"archive":null,"access":"how you obtained it"}
 
