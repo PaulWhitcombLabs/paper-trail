@@ -3,8 +3,8 @@
 Concordance is included under the MIT License.
 
 This notice covers the copy of Concordance in `vendor/concordance/`, taken from source commit
-`7aa5a6f1a1fa00240f1e9f18f8aaaaf4d8222129`. The Concordance release repository is
-[PaulWhitcombLabs/concordance](https://github.com/PaulWhitcombLabs/concordance/tree/7aa5a6f1a1fa00240f1e9f18f8aaaaf4d8222129).
+`c77ab56328435a4e405f856273d7289dc7e662fb`. The Concordance release repository is
+[PaulWhitcombLabs/concordance](https://github.com/PaulWhitcombLabs/concordance/tree/c77ab56328435a4e405f856273d7289dc7e662fb).
 
 ## MIT License
 

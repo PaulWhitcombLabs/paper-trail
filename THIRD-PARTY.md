@@ -38,8 +38,8 @@ noise.
 Copyright (c) 2026 Concordance contributors. Concordance is included under the MIT License.
 The full notice is in [CONCORDANCE-LICENSE.md](CONCORDANCE-LICENSE.md).
 
-The copy is taken from source commit `7aa5a6f1a1fa00240f1e9f18f8aaaaf4d8222129`, also recorded in
-`vendor/concordance/VERSION`. The Concordance release repository is [PaulWhitcombLabs/concordance](https://github.com/PaulWhitcombLabs/concordance/tree/7aa5a6f1a1fa00240f1e9f18f8aaaaf4d8222129).
+The copy is taken from source commit `c77ab56328435a4e405f856273d7289dc7e662fb`, also recorded in
+`vendor/concordance/VERSION`. The Concordance release repository is [PaulWhitcombLabs/concordance](https://github.com/PaulWhitcombLabs/concordance/tree/c77ab56328435a4e405f856273d7289dc7e662fb).
 It is changed upstream, not here.
 
 ## Citation styles (CSL)
