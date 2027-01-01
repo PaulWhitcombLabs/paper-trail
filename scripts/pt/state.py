@@ -318,8 +318,13 @@ def report(args, code, lines, **extra):
 def init(args, root):
     if not args.title.strip():
         raise PaperError("The title is empty.")
-    if (root / "paper.json").exists():
+    if os.path.lexists(root / "paper.json"):
         raise PaperError(f"{root} already holds a paper.json. Nothing was changed.")
+    for name in ("build", "final"):
+        if os.path.lexists(root / name):
+            raise PaperError(f"{root} already holds {name}. The build/ and final/ output folders belong to "
+                             "paper-trail. Use a dedicated new paper folder and keep personal copies out of "
+                             "build/ and final/. Nothing was changed.")
     root.mkdir(parents=True, exist_ok=True)
     data = {"schema": 1, "title": args.title.strip(), "style": args.style,
             "stage": "question", "approvals": {}, "checks": {}, **({"sample": True} if args.sample else {})}
